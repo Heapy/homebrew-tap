@@ -34,3 +34,13 @@ stapled notarization ticket. See the
 [release notes](https://github.com/Heapy/kinetica-terminal/releases/tag/v0.5.1)
 for changes, validation and known limitations. The release was tested on macOS 27.3.
 Older macOS versions remain untested.
+
+### Kuatu
+
+[Kuatu](https://github.com/Heapy/kuatu) watches Gradle, Kotlin, Kotlin/Native and SDKMAN! caches from the menu bar. It notifies you about newly installed versions and shows disk usage by tool.
+
+```bash
+brew install --cask Heapy/tap/kuatu
+```
+
+Requires an Apple Silicon Mac running macOS Monterey or later.
