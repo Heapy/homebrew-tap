@@ -28,9 +28,9 @@ Native macOS terminal for Apple Silicon with Metal rendering, tabs, search and s
 brew install --cask Heapy/tap/kinetica-terminal
 ```
 
-Requires an Apple Silicon Mac and macOS Monterey or later. The current `0.5.0`
+Requires an Apple Silicon Mac and macOS Monterey or later. The current `0.5.1`
 release is signed with Developer ID and notarized by Apple, with a
 stapled notarization ticket. See the
-[release notes](https://github.com/Heapy/kinetica-terminal/releases/tag/v0.5.0)
-for changes, validation and known limitations. Older macOS versions have not
-been tested; the release was tested on macOS 27.0.1.
+[release notes](https://github.com/Heapy/kinetica-terminal/releases/tag/v0.5.1)
+for changes, validation and known limitations. The release was tested on macOS 27.3.
+Older macOS versions remain untested.

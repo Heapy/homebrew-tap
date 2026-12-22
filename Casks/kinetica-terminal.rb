@@ -1,6 +1,6 @@
 cask "kinetica-terminal" do
-  version "0.5.0"
-  sha256 "1b4634133ca5069203fcf6aa52e0b787369973336b87b2ab5561249cf7bee99d"
+  version "0.5.1"
+  sha256 "69da6ccf796718110839a69ddc70850b3bd3c2a5ab30adc90edd8c588bb8ef97"
 
   url "https://github.com/Heapy/kinetica-terminal/releases/download/v#{version}/Kinetica-Terminal-#{version}-macos-arm64.zip"
   name "Kinetica Terminal"
